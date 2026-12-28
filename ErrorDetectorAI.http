@@ -1,0 +1,11 @@
+@ErrorDetectorAI_HostAddress = http://localhost:5177
+
+GET {{ErrorDetectorAI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ErrorDetectorAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

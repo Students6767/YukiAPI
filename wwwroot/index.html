@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Проверка кода</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Проверка кода</h1>
+
+    <div class="page-layout">
+        <main>
+            <form id="reviewForm">
+                <label for="language">Язык программирования</label>
+                <input id="language" value="C#" required>
+
+                <label for="code">Код</label>
+                <textarea id="code" rows="10" required></textarea>
+
+                <label for="errorText">Текст ошибки</label>
+                <textarea id="errorText" rows="4" required></textarea>
+
+                <button type="submit">Найти причину ошибки</button>
+            </form>
+
+            <p id="status"></p>
+
+            <section id="result" hidden>
+                <h2>Причина</h2>
+                <p id="cause"></p>
+
+                <h2>Исправленный код</h2>
+                <pre id="fixedCode"></pre>
+
+                <h2>Серьёзность</h2>
+                <p id="severity"></p>
+            </section>
+        </main>
+
+        <aside>
+            <h2>История ошибок</h2>
+            <ul id="historyList"></ul>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
